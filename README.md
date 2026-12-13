@@ -4,9 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:38bdf8&height=200&section=header&text=Fatima%20Ali&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38" width="100%" />
 
-# Fatima Ali 👋
 
-### Flutter Developer
 
 Building mobile applications with Flutter · Dart · Firebase
 
