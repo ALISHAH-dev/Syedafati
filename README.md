@@ -120,15 +120,15 @@ Contributing to the **Wikimedia Commons Android application**.
 
 ---
 
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://camo.githubusercontent.com/94d65ddb5f64ed3d84517cbe564eeb48711951ea534a217a6f4005a2dc37b70a/68747470733a2f2f6769746875622d70726f66696c652d74726f7068792e76657263656c2e6170702f3f757365726e616d653d414c49534841482d646576267468656d653d6e6f7264266e6f2d6672616d653d74727565266e6f2d62673d74727565266d617267696e2d773d38" width="100%" />
+<img src="https://gitshine.com/trophy?username=ALISHAH-dev&theme=nord&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies" />
 
 </div>
 
----
 
 ## 📈 Contribution Activity
 
