@@ -1,4 +1,5 @@
 
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:38bdf8&height=200&section=header&text=Fatima%20Ali&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38" width="100%" />
@@ -14,11 +15,6 @@ Building mobile applications with Flutter · Dart · Firebase
 <br/>
 
 <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Available-7dd3fc?style=for-the-badge&logo=github&logoColor=black" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ALISHAH-dev&label=Profile%20Views&color=7dd3fc&style=flat-square" />
-<img src="https://img.shields.io/github/followers/ALISHAH-dev?label=Followers&style=flat-square&color=7dd3fc" />
 
 </div>
 
@@ -65,9 +61,13 @@ A Flutter-based task management and productivity application.
 
 **Technologies:** Flutter · Dart · Provider
 
+<div align="center">
+
 <a href="https://github.com/ALISHAH-dev/Tasky-flutter">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=ALISHAH-dev&repo=Tasky-flutter&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
 </a>
+
+</div>
 
 🔗 [View Repository](https://github.com/ALISHAH-dev/Tasky-flutter)
 
@@ -77,9 +77,13 @@ A Flutter project integrating Firebase services.
 
 **Technologies:** Flutter · Dart · Firebase
 
+<div align="center">
+
 <a href="https://github.com/ALISHAH-dev/flutter-firebase-app">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=ALISHAH-dev&repo=flutter-firebase-app&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
 </a>
+
+</div>
 
 🔗 [View Repository](https://github.com/ALISHAH-dev/flutter-firebase-app)
 
@@ -120,7 +124,7 @@ Contributing to the **Wikimedia Commons Android application**.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ALISHAH-dev&theme=nord&no-frame=true&no-bg=true&margin-w=8" />
+<img src="https://camo.githubusercontent.com/94d65ddb5f64ed3d84517cbe564eeb48711951ea534a217a6f4005a2dc37b70a/68747470733a2f2f6769746875622d70726f66696c652d74726f7068792e76657263656c2e6170702f3f757365726e616d653d414c49534841482d646576267468656d653d6e6f7264266e6f2d6672616d653d74727565266e6f2d62673d74727565266d617267696e2d773d38" width="100%" />
 
 </div>
 
@@ -130,7 +134,11 @@ Contributing to the **Wikimedia Commons Android application**.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ALISHAH-dev&bg_color=2e3440&color=7dd3fc&line=7dd3fc&point=88c0d0&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ALISHAH-dev&theme=nord&hide_border=true" width="100%" />
+
+<br/>
+
+<img src="https://ghchart.rshah.org/7dd3fc/ALISHAH-dev" width="100%" />
 
 </div>
 
@@ -155,4 +163,5 @@ Contributing to the **Wikimedia Commons Android application**.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,100:7dd3fc&height=120&section=footer" width="100%" />
 
 </div>
+
 
